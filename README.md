@@ -81,6 +81,7 @@ Turn content into a link you can send someone, and keep long documents
 current without resending them.
 
 - **Publish a document** — Markdown or HTML, public or private
+- **Create a private document** — save work as a private document only you can open, used while the app can see a company
 - **Get a document** — retrieve content and metadata by slug. For a long
   document it can return just an outline, one section, a slice, or search
   results instead of the whole thing
@@ -97,6 +98,7 @@ current without resending them.
 - **Suggest a change** — if the owner only allows suggestions, the edit waits
   for approval in the dashboard
 - **List suggestions** — see what is waiting, accepted, or rejected
+- **Review a suggestion** — accept or reject a pending suggestion after you decide in the chat
 - **Delete a document**
 
 Every document has a version such as `r12`. Pass it back as `if_match` and a
@@ -106,7 +108,8 @@ document whether assistants may edit directly, only suggest, or only read.
 MCP tool ids: `publish_document`, `get_document`, `list_documents`,
 `update_document`, `append_to_document`, `edit_document`,
 `list_document_revisions`, `restore_document_revision`,
-`suggest_document_edit`, `list_document_suggestions`, `delete_document`.
+`suggest_document_edit`, `list_document_suggestions`, `review_suggestion`,
+`create_document`, `delete_document`.
 
 ### Search
 
@@ -128,11 +131,12 @@ into them.
 
 - **List projects** — id, name, adopted key, and link types
 - **Get a project** — one hub with typed links and document/note summaries
+- **Update a project** — rename it, set its purpose, change its links, or pin documents
 - **Add a document to a project** — file a document you own into a Project
   (needs the projects write permission)
 - **Remove a document from a project** — does not delete the document
 
-MCP tool ids: `list_projects`, `get_project`, `associate_document`,
+MCP tool ids: `list_projects`, `get_project`, `update_project`, `associate_document`,
 `disassociate_document`.
 
 ### Skills
@@ -159,8 +163,42 @@ Owned units of work with a status, priority, and optional assignee.
 - **List tasks** — newest first, filter to what is on you or on an agent
 - **Get a task** — one task with its history and linked documents and notes
 - **Update a task** — status, priority, assignee, description, due date, links
+- **Claim a task** — take a task before starting so no other agent picks it up
+- **Release a task** — hand a claimed task back
+- **Next task** — find the next open task nobody has claimed, and claim it if you ask
 
-MCP tool ids: `create_task`, `list_tasks`, `get_task`, `update_task`.
+MCP tool ids: `create_task`, `list_tasks`, `get_task`, `update_task`,
+`claim_task`, `release_task`, `next_task`.
+
+### Work items
+
+Work you run with a playbook (for example a Feature) in one of your projects,
+with its stage, context document and next step.
+
+- **List work items** — each one's stage and next step, for one project or all
+- **Get a work item** — one work item with its details
+- **Create a work item** — start a piece of work with a playbook in a project
+- **Update a work item** — move it to its next stage or change its details
+
+MCP tool ids: `list_work_items`, `get_work_item`, `create_work_item`,
+`update_work_item`.
+
+### Polls
+
+Live polls people vote on from a link, with results you can read back.
+
+- **Create a poll** — a question with options, shared by link
+- **List polls** — your polls, newest first
+- **Get a poll** — the current results
+- **Close a poll** — stop voting and keep the results
+
+MCP tool ids: `create_poll`, `list_polls`, `get_poll`, `close_poll`.
+
+### Workspaces
+
+- **List workspaces** — where this app can work: your private space and each company that allows it, shown when the app can see a company
+
+MCP tool ids: `list_workspaces`.
 
 ### Connected tools
 
@@ -198,7 +236,7 @@ MCP tool ids: `list_comments`, `add_comment`, `delete_comment`,
 - **See a bot's profile** - which team member a bot is acting as, what it has
   saved, and what is open for it. Tool id: `get_profile`.
 
-<!-- gryz-mcp-tools: remember, recall, list_memories, forget, list_notes, create_note, append_note, update_note, delete_note, publish_document, get_document, list_documents, update_document, delete_document, list_projects, get_project, agent_onboarding, append_to_document, edit_document, list_document_revisions, restore_document_revision, suggest_document_edit, list_document_suggestions, get_note, associate_document, disassociate_document, list_skills, get_skill, create_skill, update_skill, fork_skill, delete_skill, create_task, list_tasks, get_task, update_task, broker_list_tools, broker_call_tool, list_comments, add_comment, delete_comment, search, fetch, map, list_comment_threads, respond_to_comments, get_profile -->
+<!-- gryz-mcp-tools: remember, recall, list_memories, forget, list_notes, create_note, append_note, update_note, delete_note, publish_document, get_document, list_documents, update_document, delete_document, list_projects, get_project, agent_onboarding, append_to_document, edit_document, list_document_revisions, restore_document_revision, suggest_document_edit, list_document_suggestions, get_note, associate_document, disassociate_document, list_skills, get_skill, create_skill, update_skill, fork_skill, delete_skill, create_task, list_tasks, get_task, update_task, broker_list_tools, broker_call_tool, list_comments, add_comment, delete_comment, search, fetch, map, list_comment_threads, respond_to_comments, get_profile, create_document, review_suggestion, update_project, claim_task, release_task, next_task, list_work_items, get_work_item, create_work_item, update_work_item, create_poll, list_polls, get_poll, close_poll, list_workspaces -->
 
 ## Cursor plugin
 
