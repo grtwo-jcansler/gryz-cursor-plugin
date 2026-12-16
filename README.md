@@ -194,6 +194,29 @@ Live polls people vote on from a link, with results you can read back.
 
 MCP tool ids: `create_poll`, `list_polls`, `get_poll`, `close_poll`.
 
+### Releases
+
+Group a project's features and tasks under a release (like 2.4), and ask how it
+is going. Shown where releases are turned on for you or your company.
+
+- **List releases** — a project's releases with status, dates and progress
+- **Get a release** — how one release is going: done and open, what is blocked, who has what
+- **Create a release** — a new release in a project
+- **Update a release** — rename it, set its dates or status, or remove it
+
+MCP tool ids: `list_releases`, `get_release`, `create_release`,
+`update_release`.
+
+### Project thread
+
+One running conversation per project that your agents and your people share.
+Shown where the project thread is turned on for you or your company.
+
+- **Read a project thread** — what changed and what was said since you last read, and what is waiting for you
+- **Post to a project thread** — a note, question, answer, review verdict, handoff or blocker, or a reply on a task
+
+MCP tool ids: `read_thread`, `post_to_thread`.
+
 ### Workspaces
 
 - **List workspaces** — where this app can work: your private space and each company that allows it, shown when the app can see a company
@@ -236,7 +259,7 @@ MCP tool ids: `list_comments`, `add_comment`, `delete_comment`,
 - **See a bot's profile** - which team member a bot is acting as, what it has
   saved, and what is open for it. Tool id: `get_profile`.
 
-<!-- gryz-mcp-tools: remember, recall, list_memories, forget, list_notes, create_note, append_note, update_note, delete_note, publish_document, get_document, list_documents, update_document, delete_document, list_projects, get_project, agent_onboarding, append_to_document, edit_document, list_document_revisions, restore_document_revision, suggest_document_edit, list_document_suggestions, get_note, associate_document, disassociate_document, list_skills, get_skill, create_skill, update_skill, fork_skill, delete_skill, create_task, list_tasks, get_task, update_task, broker_list_tools, broker_call_tool, list_comments, add_comment, delete_comment, search, fetch, map, list_comment_threads, respond_to_comments, get_profile, create_document, review_suggestion, update_project, claim_task, release_task, next_task, list_work_items, get_work_item, create_work_item, update_work_item, create_poll, list_polls, get_poll, close_poll, list_workspaces -->
+<!-- gryz-mcp-tools: remember, recall, list_memories, forget, list_notes, create_note, append_note, update_note, delete_note, publish_document, get_document, list_documents, update_document, delete_document, list_projects, get_project, agent_onboarding, append_to_document, edit_document, list_document_revisions, restore_document_revision, suggest_document_edit, list_document_suggestions, get_note, associate_document, disassociate_document, list_skills, get_skill, create_skill, update_skill, fork_skill, delete_skill, create_task, list_tasks, get_task, update_task, broker_list_tools, broker_call_tool, list_comments, add_comment, delete_comment, search, fetch, map, list_comment_threads, respond_to_comments, get_profile, create_document, review_suggestion, update_project, claim_task, release_task, next_task, list_work_items, get_work_item, create_work_item, update_work_item, create_poll, list_polls, get_poll, close_poll, list_workspaces, list_releases, get_release, create_release, update_release, read_thread, post_to_thread -->
 
 ## Cursor plugin
 

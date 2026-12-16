@@ -248,6 +248,30 @@
     {
       "name": "list_workspaces",
       "readmeLabel": "List workspaces"
+    },
+    {
+      "name": "list_releases",
+      "readmeLabel": "List releases"
+    },
+    {
+      "name": "get_release",
+      "readmeLabel": "Get a release"
+    },
+    {
+      "name": "create_release",
+      "readmeLabel": "Create a release"
+    },
+    {
+      "name": "update_release",
+      "readmeLabel": "Update a release"
+    },
+    {
+      "name": "read_thread",
+      "readmeLabel": "Read a project thread"
+    },
+    {
+      "name": "post_to_thread",
+      "readmeLabel": "Post to a project thread"
     }
   ]
 }
